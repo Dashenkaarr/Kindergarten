@@ -1,0 +1,23 @@
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormChildren.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormLogin.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormMain.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormMessages.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormPayments.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormProfile.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormReports.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая_ПИ1.FormSchedule.resources
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.csproj.GenerateResource.cache
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.AssemblyInfoInputs.cache
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.AssemblyInfo.cs
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.csproj.CoreCompileInputs.cache
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\bin\Debug\net8.0-windows\Курсовая ПИ1.exe
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\bin\Debug\net8.0-windows\Курсовая ПИ1.deps.json
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\bin\Debug\net8.0-windows\Курсовая ПИ1.runtimeconfig.json
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\bin\Debug\net8.0-windows\Курсовая ПИ1.dll
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\bin\Debug\net8.0-windows\Курсовая ПИ1.pdb
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.dll
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\refint\Курсовая ПИ1.dll
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.pdb
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\Курсовая ПИ1.genruntimeconfig.cache
+C:\Users\dasha\source\repos\Курсовая ПИ1\Курсовая ПИ1\obj\Debug\net8.0-windows\ref\Курсовая ПИ1.dll
